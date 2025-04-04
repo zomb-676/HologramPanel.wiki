@@ -237,5 +237,5 @@ fun hideEntity(entityType: EntityType<*>) {
  */
 fun hideEntity(code: Predicate<Entity>) {
     hideEntityCallback.add(code)
-    }
+}
 ```
