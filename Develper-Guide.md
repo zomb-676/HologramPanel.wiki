@@ -239,3 +239,8 @@ fun hideEntity(code: Predicate<Entity>) {
     hideEntityCallback.add(code)
 }
 ```
+
+# Debug
+
+All hologram debug commands are under `/hologram_panel debug ...`
+there we have debug_layer, debug_box(display hologram create, hologram data sync, hologram remove`, debug_debug_widget, debug_network_usage
