@@ -1,6 +1,6 @@
 # Developer Guide
 
-note that Hologram Panel is api is still not stable
+note that Hologram Panel's api is still not stable
 
 ## Create your plugin
 
@@ -25,7 +25,7 @@ fun targetClass(): Class<V>
 ## HologramContext
 
 the `HologramContext` class holds all the context information
-when a Hologram Widget (will call it`Hologram` in the following contents) should
+when a Hologram Widget (will call it `Hologram` in the following contents) should
 be created, also with some useful helper class
 provided. Note that, the `STREAM_CODEC` is not none-exception,
 if you want to decode it you should take care, the `encode` is always
@@ -36,7 +36,7 @@ safe.
 the `ComponetProvider<T:HologramContext, V>` is the base class
 you should do to add your component. `Holograms` are designed data driven, the `hologram`
 will be partial re-build the part that the understandably changes, this is implemented
-by the class called `Remember`. Remember tact, `ComponentProvider` is singleton and
+by the class called `Remember`. Remember that, `ComponentProvider` is singleton and
 registered on both physical sides. The build part will be written
 in detail later.
 
@@ -199,7 +199,7 @@ fun appliesTo(context: T, check: V): Boolean = true
 ## HologramTicket
 
 HologramPanel use a system called `HologramTicket` to control if a `Hologram`
-should live or not. Note that, `Hologram` will must be removed if the `Context`
+should live or not. Note that, `Hologram` will be removed if the `Context`
 is not valid anymore. For blocks, the `Block`(not `BlockState`) changes,
 for entity, the `Entity` is `removed`
 
