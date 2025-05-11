@@ -98,3 +98,8 @@ Right-clicking it will bind the selected hologram's information to it, or set th
 The `CycleSelector` also supports a quick hide or recovery operation
 ![hide](https://github.com/user-attachments/assets/8e6b1993-1de7-4e3d-a9b1-243e3d3b120e)
 
+Hologram will be hidden if no information is provided to save screen space to make UI more clear  
+enable force display mode will display them by `ctrl`(default)
+![force_display](https://github.com/user-attachments/assets/973b4a53-365a-4522-95b3-d4d197424b1d)
+
+
